@@ -1,0 +1,46 @@
+Mar  1 02:11:01 server sshd[3821]: Failed password for root from 185.234.218.45 port 54321 ssh2
+Mar  1 02:11:03 server sshd[3822]: Failed password for root from 185.234.218.45 port 54322 ssh2
+Mar  1 02:11:05 server sshd[3823]: Failed password for admin from 185.234.218.45 port 54323 ssh2
+Mar  1 02:11:07 server sshd[3824]: Failed password for root from 185.234.218.45 port 54324 ssh2
+Mar  1 02:11:09 server sshd[3825]: Failed password for ubuntu from 185.234.218.45 port 54325 ssh2
+Mar  1 02:11:11 server sshd[3826]: Failed password for pi from 185.234.218.45 port 54326 ssh2
+Mar  1 02:11:13 server sshd[3827]: Failed password for test from 185.234.218.45 port 54327 ssh2
+Mar  1 02:11:15 server sshd[3828]: Failed password for deploy from 185.234.218.45 port 54328 ssh2
+Mar  1 02:11:17 server sshd[3829]: Failed password for git from 185.234.218.45 port 54329 ssh2
+Mar  1 02:11:19 server sshd[3830]: Failed password for vagrant from 185.234.218.45 port 54330 ssh2
+Mar  1 02:11:21 server sshd[3831]: Failed password for oracle from 185.234.218.45 port 54331 ssh2
+Mar  1 02:11:23 server sshd[3832]: Failed password for postgres from 185.234.218.45 port 54332 ssh2
+Mar  1 02:15:00 server sshd[3900]: Accepted password for deploy from 185.234.218.45 port 54400 ssh2
+Mar  1 02:15:01 server sshd[3901]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Mar  1 03:00:01 server sshd[4010]: Invalid user ftp from 91.200.12.77
+Mar  1 03:00:03 server sshd[4011]: Invalid user mail from 91.200.12.77
+Mar  1 03:00:05 server sshd[4012]: Invalid user backup from 91.200.12.77
+Mar  1 03:00:07 server sshd[4013]: Invalid user webmaster from 91.200.12.77 port 38921
+Mar  1 03:00:09 server sshd[4014]: Invalid user mysql from 91.200.12.77 port 38922
+Mar  1 03:00:11 server sshd[4015]: Connection closed by invalid user guest 91.200.12.77 port 38923 [preauth]
+Mar  1 03:00:13 server sshd[4016]: Connection closed by invalid user nobody 91.200.12.77 port 38924 [preauth]
+Mar  1 03:00:15 server sshd[4017]: Connection closed by 91.200.12.77 port 38925 [preauth]
+Mar  1 03:00:17 server sshd[4018]: Connection closed by 91.200.12.77 port 38926 [preauth]
+Mar  1 03:00:19 server sshd[4019]: Connection closed by 91.200.12.77 port 38927 [preauth]
+Mar  1 03:00:21 server sshd[4020]: Connection closed by 91.200.12.77 port 38928 [preauth]
+Mar  1 03:00:23 server sshd[4021]: Connection closed by 91.200.12.77 port 38929 [preauth]
+Mar  1 03:00:25 server sshd[4022]: Connection closed by 91.200.12.77 port 38930 [preauth]
+Mar  1 03:00:27 server sshd[4023]: Connection closed by 91.200.12.77 port 38931 [preauth]
+Mar  1 03:00:29 server sshd[4024]: Connection closed by 91.200.12.77 port 38932 [preauth]
+Mar  1 03:00:31 server sshd[4025]: Connection closed by 91.200.12.77 port 38933 [preauth]
+Mar  1 08:30:00 server sudo:     alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/bash
+Mar  1 08:31:00 server sudo:     alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/passwd root
+Mar  1 09:00:00 server sshd[5100]: Failed password for alice from 10.0.0.50 port 22100 ssh2
+Mar  1 09:00:05 server sshd[5101]: Failed password for alice from 10.0.0.50 port 22101 ssh2
+Mar  1 09:00:10 server sshd[5102]: Failed password for alice from 10.0.0.50 port 22102 ssh2
+Mar  1 09:00:15 server sshd[5103]: Failed password for alice from 10.0.0.50 port 22103 ssh2
+Mar  1 09:00:20 server sshd[5104]: Failed password for alice from 10.0.0.50 port 22104 ssh2
+Mar  1 09:00:25 server sshd[5105]: Failed password for alice from 10.0.0.50 port 22105 ssh2
+Mar  1 10:00:00 server sshd[5200]: Accepted password for alice from 203.0.113.42 port 44200 ssh2
+Mar  1 10:00:01 server sshd[5201]: pam_unix(sshd:session): session opened for user alice by (uid=1001)
+Mar  1 11:00:00 server sudo:     bob : (authentication failure) ; TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/bin/su
+Mar  1 11:00:10 server sudo:     bob : (authentication failure) ; TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/bin/su
+Mar  1 11:00:20 server sudo:     bob : (authentication failure) ; TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/bin/su
+Mar  1 11:00:30 server sudo:     bob : (authentication failure) ; TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/bin/su
+Mar  1 12:00:00 server sshd[6000]: Accepted publickey for devops from 192.168.1.10 port 50010 ssh2
+Mar  1 12:00:01 server sshd[6001]: pam_unix(sshd:session): session opened for user devops by (uid=1002)
