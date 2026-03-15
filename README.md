@@ -282,4 +282,4 @@ python analyzer.py --log /var/log/auth.log || echo "Security alert triggered!"
 IT Support Specialist | Junior SOC Analyst
 Luxembourg
 
-[GitHub](https://github.com/ihorbezruchko) · [LinkedIn](https://linkedin.com/in/ihorbezruchko)
+[LinkedIn](https://www.linkedin.com/in/ihor-bezruchko-31637a2b7/)
